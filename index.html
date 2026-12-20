@@ -3,63 +3,145 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Café Villa Velvet — Enlaces</title>
+  <title>Café Villa Velvet | Enlaces</title>
   <style>
     :root {
-      --bg: #f6f3ec;
-      --card: #ffffff;
-      --ink: #1b2e23;
-      --accent: #1f4d36;
-      --border: #d9d3c7;
+      --verde-bosque: #1b3b2b;
+      --verde-hover: #27523c;
+      --blanco-marfil: #f7f4ec;
+      --texto-oscuro: #1f2421;
+      --acento-dorado: #c69c53;
     }
-    * { box-sizing: border-box; }
-    body {
+
+    * {
+      box-sizing: border-box;
       margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      display: grid;
-      place-items: center;
-      min-height: 100vh;
-      padding: 24px;
+      padding: 0;
     }
-    main {
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: var(--blanco-marfil);
+      color: var(--texto-oscuro);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .card {
       width: 100%;
       max-width: 420px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px 22px;
       text-align: center;
     }
-    h1 { margin: 0 0 6px; font-size: 1.5rem; }
-    p { margin: 0 0 22px; color: #4c5c52; font-size: 0.95rem; }
-    .links { display: grid; gap: 12px; }
-    a {
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background-color: var(--verde-bosque);
+      color: var(--blanco-marfil);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin: 0 auto 16px;
+      border: 3px solid var(--acento-dorado);
+      overflow: hidden;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      color: var(--verde-bosque);
+      margin-bottom: 6px;
+    }
+
+    .bio {
+      font-size: 0.95rem;
+      color: #4a554e;
+      margin-bottom: 24px;
+      line-height: 1.4;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
       display: block;
+      width: 100%;
+      padding: 15px 20px;
+      background-color: var(--verde-bosque);
+      color: var(--blanco-marfil);
       text-decoration: none;
-      background: var(--accent);
-      color: #fff;
-      padding: 14px 16px;
       border-radius: 12px;
       font-weight: 600;
+      font-size: 1rem;
+      transition: transform 0.15s ease, background-color 0.2s ease;
+      box-shadow: 0 4px 10px rgba(27, 59, 43, 0.12);
     }
-    a.secondary {
-      background: transparent;
-      color: var(--ink);
-      border: 1px solid var(--border);
+
+    .btn:hover {
+      background-color: var(--verde-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn.secundario {
+      background-color: #ffffff;
+      color: var(--verde-bosque);
+      border: 1.5px solid var(--verde-bosque);
+      box-shadow: none;
+    }
+
+    .btn.secundario:hover {
+      background-color: #ece8dd;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 0.8rem;
+      color: #6c7570;
     }
   </style>
 </head>
 <body>
-  <main>
+  <main class="card">
+    <!-- Si tienes logo en imagen, reemplaza VV por: <img src="logo.png" alt="Café Villa Velvet"> -->
+    <div class="avatar">VV</div>
+
     <h1>Café Villa Velvet</h1>
-    <p>Elige a dónde quieres ir</p>
+    <p class="bio">Café de especialidad de Oiba, Santander · 1.680 msnm</p>
+
     <div class="links">
-      <a href="https://wa.me/573115940986" target="_blank" rel="noopener">Pedir por WhatsApp</a>
-      <a class="secondary" href="https://instagram.com/CAFEVILLAVELVET" target="_blank" rel="noopener">Instagram</a>
-      <a class="secondary" href="https://TU_USUARIO.github.io/TU_TIENDA/" target="_blank" rel="noopener">Catálogo / Tienda</a>
+      <a class="btn" href="https://wa.me/573115940986?text=Hola%2C%20quiero%20informaci%C3%B3n%20y%20pedir%20Caf%C3%A9%20Villa%20Velvet" target="_blank" rel="noopener">
+        WhatsApp · Hacer pedido
+      </a>
+
+      <a class="btn secundario" href="https://cafevillavelvet.com/" target="_blank" rel="noopener">
+        Página web / Tienda
+      </a>
+
+      <a class="btn secundario" href="https://www.instagram.com/cafe.villavelvet?jplx=MWEyMnkxbjU5aGM3aA==" target="_blank" rel="noopener">
+        Instagram · @cafe.villavelvet
+      </a>
+
+      <a class="btn secundario" href="https://www.facebook.com/share/1D5DRnMdQ1/" target="_blank" rel="noopener">
+        Facebook
+      </a>
     </div>
+
+    <footer>© 2026 Café Villa Velvet</footer>
   </main>
 </body>
 </html>
