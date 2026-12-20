@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Villa Velvet — Enlaces</title>
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --card: #ffffff;
+      --ink: #1b2e23;
+      --accent: #1f4d36;
+      --border: #d9d3c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    main {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 22px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.5rem; }
+    p { margin: 0 0 22px; color: #4c5c52; font-size: 0.95rem; }
+    .links { display: grid; gap: 12px; }
+    a {
+      display: block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+    }
+    a.secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Café Villa Velvet</h1>
+    <p>Elige a dónde quieres ir</p>
+    <div class="links">
+      <a href="https://wa.me/573115940986" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <a class="secondary" href="https://instagram.com/CAFEVILLAVELVET" target="_blank" rel="noopener">Instagram</a>
+      <a class="secondary" href="https://TU_USUARIO.github.io/TU_TIENDA/" target="_blank" rel="noopener">Catálogo / Tienda</a>
+    </div>
+  </main>
+</body>
+</html>
